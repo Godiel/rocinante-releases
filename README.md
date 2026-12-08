@@ -1,23 +1,45 @@
 # Rocinante
 
-**Un entorno de texto para escritores.** Gratis, sin cuenta y sin conexión. Aquí se publican sus instaladores; el código es privado.
+**Escribe tu novela sin perder el hilo:** personajes, lugares y tramas a la vista mientras escribes. Gratis, sin cuenta y sin conexión. Aquí se publican sus instaladores; el código es privado.
 
 © 2026 Godiel. Todos los derechos reservados. El uso de Rocinante con estos instaladores es gratuito y personal, y las obras que escribas son tuyas.
 
+[![Escribe la obra. Rocinante guarda el hilo.](imagenes/01-escritura.jpg)](https://apps.microsoft.com/detail/9P6SRMNTSJDT)
+
+<table>
+  <tr>
+    <td><img src="imagenes/02-tablero.jpg" alt="Tablero: cada personaje, cada lugar, cada trama."></td>
+    <td><img src="imagenes/03-hilos.jpg" alt="Hilos: sigue cada hilo, capítulo a capítulo."></td>
+  </tr>
+  <tr>
+    <td><img src="imagenes/04-fichas.jpg" alt="Fichas que recuerdan por ti."></td>
+    <td><img src="imagenes/05-notas.jpg" alt="Notas: ideas sueltas, en su sitio."></td>
+  </tr>
+  <tr>
+    <td><img src="imagenes/06-concentracion.jpg" alt="Concentración: solo tú y la página."></td>
+    <td><img src="imagenes/07-paginas.jpg" alt="Páginas: mira tu libro como un libro."></td>
+  </tr>
+  <tr>
+    <td><img src="imagenes/08-luz-de-vela.jpg" alt="Luz de vela: para escribir cuando todos duermen."></td>
+    <td><img src="imagenes/09-exportar.jpg" alt="Exportar: de tu escritorio a la imprenta."></td>
+  </tr>
+</table>
+
 ## Instalar
 
-Descarga el instalador de tu sistema desde la [última versión](https://github.com/Godiel/rocinante-releases/releases/latest). Rocinante no necesita nada más: ni cuenta, ni registro, ni conexión para escribir.
+Rocinante está disponible para **Windows 10 y 11**. No necesita nada más: ni cuenta, ni registro, ni conexión para escribir.
 
-| Sistema | Archivo |
-|---|---|
-| Windows 10 y 11 | `Rocinante_x.y.z_x64-setup.exe` |
-| macOS 11 o posterior (Apple Silicon e Intel) | `Rocinante_x.y.z_universal.dmg` |
-| Linux (cualquier distribución) | `Rocinante_x.y.z_amd64.AppImage` |
-| Debian, Ubuntu y derivadas | `Rocinante_x.y.z_amd64.deb` |
+### Desde la Microsoft Store (recomendado)
 
-Los instaladores **aún no están firmados**, así que tu sistema avisará de que el **editor no está verificado**. Es lo esperado mientras Rocinante no tenga certificado de firma: los instaladores son los oficiales, y las actualizaciones sí van firmadas con la clave del proyecto. Estos son los pasos para abrirlos la primera vez.
+[**Rocinante: Escritura Creativa** en la Microsoft Store](https://apps.microsoft.com/detail/9P6SRMNTSJDT)
 
-### Windows
+Pulsa **Obtener** y la Store lo instala y lo mantiene al día. Es la forma más sencilla: sin avisos de seguridad ni pasos extra.
+
+### Con el instalador
+
+Si prefieres no usar la Store, descarga `Rocinante_x.y.z_x64-setup.exe` desde la [última versión](https://github.com/Godiel/rocinante-releases/releases/latest).
+
+Este instalador **aún no está firmado**, así que Windows avisará de que el **editor no está verificado**. Es lo esperado mientras Rocinante no tenga certificado de firma: el instalador es el oficial, y las actualizaciones sí van firmadas con la clave del proyecto.
 
 1. Abre `Rocinante_…-setup.exe`.
 2. Si aparece «Windows protegió su PC», pulsa **Más información** y después **Ejecutar de todas formas**.
@@ -25,24 +47,9 @@ Los instaladores **aún no están firmados**, así que tu sistema avisará de qu
 
 Para desinstalarlo: Configuración → Aplicaciones → Rocinante → Desinstalar. Tus obras no se tocan.
 
-### macOS
+### macOS y Linux
 
-1. Abre el `.dmg` y arrastra **Rocinante** a la carpeta **Aplicaciones**.
-2. La primera vez, en Aplicaciones, haz **clic derecho** (o Control + clic) sobre Rocinante y elige **Abrir**. Después, **Abrir** otra vez en el aviso.
-3. Si macOS no deja abrirlo, ve a Ajustes del Sistema → Privacidad y seguridad. Abajo verás «Rocinante se ha bloqueado»: pulsa **Abrir igualmente**.
-
-A partir de ahí se abre con un clic, como cualquier otra app.
-
-### Linux
-
-**AppImage** (cualquier distribución):
-
-1. Dale permiso de ejecución: clic derecho → Propiedades → Permisos → «Permitir ejecutar como programa». O, en una terminal, `chmod +x Rocinante_*.AppImage`.
-2. Ábrelo con doble clic.
-
-**.deb** (Debian, Ubuntu y derivadas): ábrelo con el instalador de software, o en una terminal `sudo apt install ./Rocinante_*.deb`.
-
-Para guardar las claves del escudero, Rocinante usa el almacén de claves del escritorio a través de `secret-tool` (paquete `libsecret-tools` en Debian y Ubuntu).
+Llegarán más adelante, cuando se hayan probado a fondo en equipos reales. Mientras tanto no se publican instaladores para esos sistemas.
 
 ### Tus obras
 
@@ -50,6 +57,8 @@ Una obra es un archivo `.rocinante`. Con Rocinante instalado, se abre con **dobl
 
 ### Versiones nuevas
 
-Al abrir una obra, Rocinante mira si hay una versión nueva. Si la hay, avisa en la barra: «Versión x.y.z disponible». Puedes actualizar en el momento, con la obra guardada antes y vuelta a abrir después, o dejarlo para más tarde. Las actualizaciones van firmadas con la clave del proyecto, y Rocinante no instala nada cuya firma no coincida.
+Si lo instalaste desde la Microsoft Store, la Store se encarga de las actualizaciones.
+
+Si usaste el instalador, al abrir una obra Rocinante mira si hay una versión nueva. Si la hay, avisa en la barra: «Versión x.y.z disponible». Puedes actualizar en el momento, con la obra guardada antes y vuelta a abrir después, o dejarlo para más tarde. Las actualizaciones van firmadas con la clave del proyecto, y Rocinante no instala nada cuya firma no coincida.
 
 Si prefieres que Rocinante no se conecte nunca por su cuenta, desmarca «Buscar versiones nuevas de Rocinante al abrir una obra» en la pantalla de inicio.
