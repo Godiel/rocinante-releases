@@ -1,6 +1,6 @@
 # Rocinante
 
-**Un entorno de texto para escritores.** Gratis, sin cuenta y sin conexión. Aquí se publican sus instaladores; el código es privado.
+**Escribe tu novela sin perder el hilo:** personajes, lugares y tramas a la vista mientras escribes. Gratis, sin cuenta y sin conexión. Aquí se publican sus instaladores; el código es privado.
 
 © 2026 Godiel. Todos los derechos reservados. El uso de Rocinante con estos instaladores es gratuito y personal, y las obras que escribas son tuyas.
 
