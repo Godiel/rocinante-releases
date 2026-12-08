@@ -4,6 +4,27 @@
 
 © 2026 Godiel. Todos los derechos reservados. El uso de Rocinante con estos instaladores es gratuito y personal, y las obras que escribas son tuyas.
 
+[![Escribe la obra. Rocinante guarda el hilo.](imagenes/01-escritura.jpg)](https://apps.microsoft.com/detail/9P6SRMNTSJDT)
+
+<table>
+  <tr>
+    <td><img src="imagenes/02-tablero.jpg" alt="Tablero: cada personaje, cada lugar, cada trama."></td>
+    <td><img src="imagenes/03-hilos.jpg" alt="Hilos: sigue cada hilo, capítulo a capítulo."></td>
+  </tr>
+  <tr>
+    <td><img src="imagenes/04-fichas.jpg" alt="Fichas que recuerdan por ti."></td>
+    <td><img src="imagenes/05-notas.jpg" alt="Notas: ideas sueltas, en su sitio."></td>
+  </tr>
+  <tr>
+    <td><img src="imagenes/06-concentracion.jpg" alt="Concentración: solo tú y la página."></td>
+    <td><img src="imagenes/07-paginas.jpg" alt="Páginas: mira tu libro como un libro."></td>
+  </tr>
+  <tr>
+    <td><img src="imagenes/08-luz-de-vela.jpg" alt="Luz de vela: para escribir cuando todos duermen."></td>
+    <td><img src="imagenes/09-exportar.jpg" alt="Exportar: de tu escritorio a la imprenta."></td>
+  </tr>
+</table>
+
 ## Instalar
 
 Rocinante está disponible para **Windows 10 y 11**. No necesita nada más: ni cuenta, ni registro, ni conexión para escribir.
